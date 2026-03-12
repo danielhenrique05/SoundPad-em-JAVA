@@ -40,7 +40,6 @@ public class MemeSoundPad  extends JFrame {
 
         botao.addActionListener(e -> {
             new Thread(() -> player.Tocar(botao.getCaminhoSom())).start();
-            System.out.println("clicou");
         });
 
         painel.add(botao);
@@ -49,8 +48,6 @@ public class MemeSoundPad  extends JFrame {
 
     public static void main(String[] args) {
         new MemeSoundPad();
-
-        System.out.println(new File("src/resources/images/ErrorMemeIMG.png").exists());
     }
 
 }

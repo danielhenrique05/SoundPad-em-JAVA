@@ -2,8 +2,6 @@ package Main;
 
 import javax.swing.*;
 import java.awt.*;
-import java.util.concurrent.ExecutionException;
-
 
 public class MemeButton extends JButton {
     private String caminhoSom;

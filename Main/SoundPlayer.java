@@ -14,7 +14,6 @@ public class SoundPlayer {
             clip.open(audioStream);
             clip.start();
 
-
         } catch (Exception e) {
             System.out.println("Erro ao tocar o som:" + caminhoSom);
             e.printStackTrace();

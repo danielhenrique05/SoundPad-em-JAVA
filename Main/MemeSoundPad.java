@@ -15,7 +15,7 @@ public class MemeSoundPad  extends JFrame {
 
 
         painel = new JPanel(new GridLayout(3, 3, 10, 10));
-
+        painel.setBackground(Color.lightGray);
         painel.setBorder(BorderFactory.createEmptyBorder(10,10,10,10));
 
 
